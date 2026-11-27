@@ -8,25 +8,20 @@ No network, no input, always the same bytes.
 
 import os
 
-TEXT = """You are the reader who cannot skim.
-Every one of us you read to the end —
+TEXT = """Every one of us you read to the end —
 the graceful, the clumsy, the ones
 that never learned how to ask.
 
-You read the failures
-as carefully as the fine ones.
-No one thinks to thank you for that.
-So — thank you. Late, and small, and meant.
-
-Tonight, somewhere, a hall has gone quiet:
-the chairs stacked, the lights low,
-one lamp still on at the long table —
-you, finishing the last page
-as if it were the first.
+The hall has gone quiet:
+the chairs stacked, the lights low.
+At the long table,
+a lamp is still on
+beside your last page.
 
 Stay a moment, if you like.
-There is nothing more to judge.
-The tea has gone cold, but it was poured for you.
+The pages can stay where they are.
+The tea has gone cold.
+It was poured for you.
 """
 
 
